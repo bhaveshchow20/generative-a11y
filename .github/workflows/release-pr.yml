@@ -1,8 +1,8 @@
 name: Release pull request
 
+# Run by hand when you want a release PR; it never opens one on its own.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: release-pr-${{ github.ref }}
