@@ -40,7 +40,7 @@ Verify these settings whenever the package matrix or release workflow changes:
 For the first functional release:
 
 1. Run the `Release dry run` workflow and inspect every package artifact.
-2. Merge the generated release pull request and dispatch `Publish packages` from
+2. Dispatch `Release pull request` to open the release PR, merge it, and dispatch `Publish packages` from
    `main`.
 3. Continue the manual assistive-technology matrix after publication and only
    claim support for combinations backed by dated results.
