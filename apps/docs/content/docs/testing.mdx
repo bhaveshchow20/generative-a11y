@@ -27,6 +27,8 @@ export const searchableText = [
   "Test a realistic app workflow",
   "Fixtures cover streaming text, tool updates, stopping, retrying, and browser announcements. Each assertion names the behavior it checks.",
   "Run the same scenarios in all three browser engines. - Check that streaming and status updates do not move focus. - Connect each app event to the runtime update and the resulting page change. - Keep controls and visible status usable without the library.",
+  "Check host focus after a control disappears",
+  "Test a host action that removes the focused control. The quote-line exercise checks the focus target after each removal and the next keyboard stop. Record the browser's keyboard-navigation settings.",
   "Record hands-on screen-reader tests",
   "For each release, record the date, browser, operating system, screen reader and version, workflow, expected result, actual result, and outcome. Repository validation checks every required field.",
   "One test describes one setup and workflow. It does not guarantee the same result with every screen reader and browser.",
@@ -78,6 +80,18 @@ announcements. Each assertion names the behavior it checks.
 - Check that streaming and status updates do not move focus.
 - Connect each app event to the runtime update and the resulting page change.
 - Keep controls and visible status usable without the library.
+
+### Check host focus after a control disappears
+
+Test a user action that removes the focused control before adding announcement
+delivery. In this [quote-line keyboard exercise](https://spreadsheettoapp.ai/compare/quote-calculator-demos#keyboard-quote-lines),
+press Enter on **Remove Site visit** and check that focus moves to **Remove
+Labour**. Remove the final row and check that focus moves to **Add materials
+line**.
+
+Check the next sequential keyboard stop and record the browser's
+keyboard-navigation settings. Confirm the visible status text separately from
+the focus assertion. These checks describe the host page's behavior.
 
 <span id="manual&#45;evidence"></span>
 
